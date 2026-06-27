@@ -1,0 +1,31 @@
+# CodeIgniter Logs and Cache
+application/cache/*
+!application/cache/index.html
+!application/cache/.htaccess
+
+application/logs/*
+!application/logs/index.html
+!application/logs/.htaccess
+
+# User Uploads
+uploads/*
+!uploads/index.html
+!uploads/.htaccess
+
+# Composer Dependencies
+vendor/
+
+# Environment and Config Overrides (Descomente se desejar ignorar o arquivo de BD original)
+# application/config/database.php
+# application/config/config.php
+
+# OS Generated Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*.bak
+*.swp

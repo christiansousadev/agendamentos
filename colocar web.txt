@@ -1,0 +1,5 @@
+alterar o .htaccess
+
+alterar o database.php
+
+alterar o config.php

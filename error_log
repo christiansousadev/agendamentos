@@ -1,0 +1,2 @@
+[06-Nov-2023 23:09:00 America/Sao_Paulo] {"message":"The User ID must match the consultant's","error":"forbidden","status":403,"cause":[]}
+[06-Nov-2023 23:09:00 America/Sao_Paulo] {"message":"client.id unauthorized to create preferences","error":"unauthorized_client_id","status":401,"cause":null}
